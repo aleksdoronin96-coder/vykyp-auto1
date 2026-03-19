@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" role="img" aria-label="Автомобиль и городской контур">
+  <defs>
+    <linearGradient id="car-body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e7bf72" />
+      <stop offset="100%" stop-color="#b47f2a" />
+    </linearGradient>
+    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d6edf7" />
+      <stop offset="100%" stop-color="#87b5c4" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="500" rx="36" fill="#101820" />
+  <g opacity="0.12" stroke="#e7bf72" stroke-width="2">
+    <path d="M40 395H600" />
+    <path d="M48 120H580" />
+    <path d="M80 80V420" />
+    <path d="M560 80V420" />
+  </g>
+  <g opacity="0.2" fill="#e9c885">
+    <rect x="110" y="150" width="48" height="180" rx="12" />
+    <rect x="174" y="210" width="38" height="120" rx="10" />
+    <rect x="228" y="170" width="56" height="160" rx="12" />
+    <rect x="300" y="120" width="34" height="210" rx="10" />
+    <rect x="350" y="190" width="64" height="140" rx="14" />
+    <rect x="430" y="150" width="52" height="180" rx="12" />
+  </g>
+  <g transform="translate(72 220)">
+    <path
+      d="M62 124c7-30 28-55 58-69l62-29c15-7 31-11 48-11h94c18 0 35 7 47 20l52 56c8 8 14 19 16 31l13 78c4 21-13 40-34 40h-26c-7 25-30 43-57 43-28 0-51-18-58-43H191c-7 25-30 43-58 43-28 0-51-18-58-43H48c-26 0-45-24-39-49l13-56Z"
+      fill="url(#car-body)"
+    />
+    <path
+      d="M196 58c10-6 22-9 33-9h87c12 0 24 5 32 14l41 45H148l48-50Z"
+      fill="url(#glass)"
+    />
+    <circle cx="128" cy="242" r="41" fill="#121920" />
+    <circle cx="128" cy="242" r="18" fill="#d0d8de" />
+    <circle cx="379" cy="242" r="41" fill="#121920" />
+    <circle cx="379" cy="242" r="18" fill="#d0d8de" />
+    <rect x="406" y="132" width="44" height="16" rx="8" fill="#fff6dd" opacity="0.8" />
+    <rect x="76" y="132" width="52" height="18" rx="9" fill="#fff6dd" opacity="0.8" />
+  </g>
+  <text
+    x="320"
+    y="72"
+    text-anchor="middle"
+    font-family="Arial, sans-serif"
+    font-size="24"
+    letter-spacing="4"
+    fill="#f3e0b2"
+    opacity="0.9"
+  >
+    ВЫКУП АВТО · НОВОСИБИРСК
+  </text>
+</svg>

@@ -1,0 +1,5 @@
+# Перед публикацией замените домен в sitemap.xml и canonical на ваш реальный.
+User-agent: *
+Allow: /
+
+Sitemap: https://vykupavto-novosibirsk.ru/sitemap.xml

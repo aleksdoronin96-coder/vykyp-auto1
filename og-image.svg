@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="ВЫКУП АВТО">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101820" />
+      <stop offset="100%" stop-color="#1b2a38" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0b768" />
+      <stop offset="100%" stop-color="#b8832d" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" rx="44" fill="url(#bg)" />
+  <circle cx="1020" cy="130" r="180" fill="#ffffff" opacity="0.04" />
+  <circle cx="170" cy="530" r="220" fill="#e0b768" opacity="0.08" />
+  <g transform="translate(92 86)">
+    <rect x="0" y="0" width="96" height="96" rx="28" fill="url(#gold)" />
+    <text x="48" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#101820">VA</text>
+    <text x="0" y="228" font-family="Arial, sans-serif" font-size="32" fill="#d8bd7d" letter-spacing="6">НОВОСИБИРСК</text>
+    <text x="0" y="138" font-family="Georgia, serif" font-size="90" font-weight="700" fill="#fff8ea">ВЫКУП АВТО</text>
+    <text x="0" y="312" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Срочный выкуп автомобилей за 1 день</text>
+    <text x="0" y="382" font-family="Arial, sans-serif" font-size="34" fill="#d9dde1">Оценка за 5–10 минут · Бесплатный выезд · Деньги сразу</text>
+    <text x="0" y="510" font-family="Arial, sans-serif" font-size="30" fill="#d8bd7d">+7 (960) 789-05-60 · aleks.doronin96@mail.ru</text>
+  </g>
+</svg>

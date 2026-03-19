@@ -1,0 +1,39 @@
+<svg width="320" height="360" viewBox="0 0 320 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="38" y1="30" x2="286" y2="336" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4F8FF"/>
+      <stop offset="1" stop-color="#E4EEFF"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="94" y1="206" x2="221" y2="314" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="78" y1="202" x2="233" y2="322" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="284" height="324" rx="36" fill="url(#bg)"/>
+  <circle cx="247" cy="77" r="24" fill="#22C55E" fill-opacity="0.16"/>
+  <circle cx="70" cy="90" r="17" fill="#F4B53F" fill-opacity="0.22"/>
+  <path d="M105 214c10-16 28-25 55-25 28 0 46 9 56 25l18 90H87l18-90Z" fill="url(#jacket)"/>
+  <path d="M127 205c7-10 18-15 33-15 16 0 28 5 35 15l11 99h-92l13-99Z" fill="url(#shirt)"/>
+  <path d="M146 207h28l-14 26-14-26Z" fill="#fff"/>
+  <path d="M138 219h44l-7 85h-30l-7-85Z" fill="#F8FAFC"/>
+  <path d="M143 214 160 233l17-19" stroke="#D7E3FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="137" y="239" width="46" height="12" rx="6" fill="#0F172A" fill-opacity="0.1"/>
+  <path d="M112 134c0-30 21-53 48-53 28 0 49 23 49 53v14c0 33-22 58-49 58-27 0-48-25-48-58v-14Z" fill="#FFD7BF"/>
+  <path d="M114 131c0-35 22-59 51-59 26 0 45 17 47 41-9-5-16-9-24-8-9 2-16 7-24 7-12 1-22-5-32-12-12 8-18 19-18 31v5h-10v-5Z" fill="#1E293B"/>
+  <path d="M120 149c4-9 9-17 15-21 8 8 18 12 30 12 10 0 18-2 28-7 5 5 10 12 14 21v4c0 28-21 50-47 50-26 0-47-22-47-50v-9h7Z" fill="#FFDCC7"/>
+  <path d="M147 156h-11" stroke="#6B4F46" stroke-width="4" stroke-linecap="round"/>
+  <path d="M182 156h-11" stroke="#6B4F46" stroke-width="4" stroke-linecap="round"/>
+  <path d="M152 177c5 4 12 4 17 0" stroke="#D37D65" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M161 166v6" stroke="#E19A82" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="136" cy="166" r="3.4" fill="#1F2937"/>
+  <circle cx="184" cy="166" r="3.4" fill="#1F2937"/>
+  <path d="M127 140c7-11 16-19 27-23 16-6 34-3 48 8" stroke="#0F172A" stroke-width="10" stroke-linecap="round"/>
+  <rect x="46" y="262" width="96" height="54" rx="18" fill="#fff"/>
+  <path d="M63 281h40" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+  <path d="M63 295h58" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="110" cy="122" r="10" fill="#F4B53F" fill-opacity="0.16"/>
+</svg>
